@@ -1,50 +1,54 @@
-# Welcome to your Expo app 👋
+<div align="center">
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+# 🎓 Coaching Guru (`edu`)
 
-## Get started
+**Cross-platform mobile & web learning app built with Expo, React Native, Expo Router, and Firebase.**
 
-1. Install dependencies
+[![Expo](https://img.shields.io/badge/Expo-52-000020?style=flat-square&logo=expo&logoColor=white)](https://expo.dev/)
+[![React Native](https://img.shields.io/badge/React_Native-Cross--Platform-61DAFB?style=flat-square&logo=react&logoColor=black)](https://reactnative.dev/)
+[![Firebase](https://img.shields.io/badge/Firebase-Auth_%26_Data-FFCA28?style=flat-square&logo=firebase&logoColor=black)](https://firebase.google.com/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)](LICENSE)
 
-   ```bash
-   npm install
-   ```
+</div>
 
-2. Start the app
+---
 
-   ```bash
-    npx expo start
-   ```
+## 📌 Overview
 
-In the output, you'll find options to open the app in a
+**Coaching Guru** is a cross-platform Android, iOS, and Web education app built on Expo Router's file-based navigation with Firebase integration and shared user context.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## ✨ Key Capabilities
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- **File-Based Routing (`app/`):** Tabbed navigation (`app/(tabs)`) alongside dedicated authentication flows (`app/auth`).
+- **Firebase Integration (`config/firebaseConfig.jsx`):** Authentication and backend data persistence.
+- **Global User Context (`context/UserDetailContext.jsx`):** Shared learner state across screens.
+- **Modular UI (`components/`):** Separated `Home` and `Shared` component libraries with custom theme constants (`constant/Colors.jsx`).
 
-## Get a fresh project
-
-When you're ready, run:
+## 🚀 Getting Started
 
 ```bash
-npm run reset-project
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Run directly on a target platform:
 
-## Learn more
+```bash
+npm run android     # Android emulator / device
+npm run ios         # iOS simulator
+npm run web         # Metro web target
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+## 📂 Project Structure
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```text
+.
+├── app/            # Expo Router screens ((tabs), auth, _layout.tsx, index.jsx)
+├── components/     # Home and Shared UI components
+├── config/         # Firebase configuration (firebaseConfig.jsx)
+├── constant/       # Theme & color tokens (Colors.jsx)
+├── context/        # UserDetailContext state provider
+├── assets/         # Fonts and app icons
+└── app.json        # Expo configuration (coaching-guru)
+```
