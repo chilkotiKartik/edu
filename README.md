@@ -1,31 +1,27 @@
 <div align="center">
 
-# 🎓 Coaching Guru (`edu`)
+<img src="./assets/hero.svg" width="100%" alt="Overview"/>
 
-**Cross-platform mobile & web learning app built with Expo, React Native, Expo Router, and Firebase.**
+<a href="https://github.com/chilkotikartik/edu"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=800&color=00FF9C&center=true&vCenter=true&width=780&height=42&lines=Overview%20%E2%80%94%20Expo%20%C2%B7%20TypeScript%3BCoaching%20Guru%20is%20a%20cross-platform%20Android%2C%20iOS%2C%20and%20Web%20education%20app%20built%20on%20Expo%20Router%27s...%3BClean%20Architecture%20%C2%B7%20Automated%20Setup%20%C2%B7%20Production%20Ready" alt="Overview animated summary"/></a>
 
-[![Expo](https://img.shields.io/badge/Expo-52-000020?style=flat-square&logo=expo&logoColor=white)](https://expo.dev/)
-[![React Native](https://img.shields.io/badge/React_Native-Cross--Platform-61DAFB?style=flat-square&logo=react&logoColor=black)](https://reactnative.dev/)
-[![Firebase](https://img.shields.io/badge/Firebase-Auth_%26_Data-FFCA28?style=flat-square&logo=firebase&logoColor=black)](https://firebase.google.com/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)](LICENSE)
+<img src="https://img.shields.io/badge/Expo-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="Expo"/> <img src="https://img.shields.io/badge/TypeScript-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="TypeScript"/>
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 📌 Overview
+## Overview
 
 **Coaching Guru** is a cross-platform Android, iOS, and Web education app built on Expo Router's file-based navigation with Firebase integration and shared user context.
 
-## ✨ Key Capabilities
+## Key Capabilities
 
 - **File-Based Routing (`app/`):** Tabbed navigation (`app/(tabs)`) alongside dedicated authentication flows (`app/auth`).
 - **Firebase Integration (`config/firebaseConfig.jsx`):** Authentication and backend data persistence.
 - **Global User Context (`context/UserDetailContext.jsx`):** Shared learner state across screens.
 - **Modular UI (`components/`):** Separated `Home` and `Shared` component libraries with custom theme constants (`constant/Colors.jsx`).
 
-## 🚀 Getting Started
+## Getting Started
 
 ```bash
 npm install
@@ -40,7 +36,7 @@ npm run ios         # iOS simulator
 npm run web         # Metro web target
 ```
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 .
@@ -52,3 +48,11 @@ npm run web         # Metro web target
 ├── assets/         # Fonts and app icons
 └── app.json        # Expo configuration (coaching-guru)
 ```
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E14,50:00B4FF,100:00FF9C&height=115&section=footer&text=OVERVIEW%20%C2%B7%20KARTIK%20CHILKOTI&fontSize=16&fontColor=E2E8F0&fontAlignY=70&animation=fadeIn" width="100%" alt="Footer"/>
+
+</div>
